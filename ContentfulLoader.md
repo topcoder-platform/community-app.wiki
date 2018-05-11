@@ -21,15 +21,9 @@ The `ContentfulLoader` container is a generic tool for content loading from
   - **`CONTENTFUL_SPACE_ID`** &mdash; ID of your Contentful space;
   - **`CONTENTFUL_CDN_API_KEY`** &mdash; Access key for
     [Content Delivery API](https://www.contentful.com/developers/docs/references/content-delivery-api/)
+  - **`CONTENTFUL_LOCAL_MODE`** &mdash; Set this to `true`.
   - **`CONTENTFUL_PREVIEW_API_KEY`** &mdash; Access key for
     [Content Preview API](https://www.contentful.com/developers/docs/references/content-preview-api/)
-
-- **The current implementation will fail to work with Contentful account different from the one being used by Topcoder. A workaround will be suggested shortly.**
-
-- You may experience 1 - 2 minutes delay between updates of content
-  in Contentful API, and the moment you see these updates in data loaded by
-  `ContentfulLoader`. This happens due to additional caching of Contentful
-  request in our own CDN. This will be changed sometime soon.
 
 ### Overview
 
@@ -131,8 +125,9 @@ themselves are returned via `entries.items` map.
   }
   ```
 
-- <a name="entryIds"></a>
-  **`entryIds`** &mdash; *String* | *String[ ]* &mdash; Optional.
+- ### **`entryIds`**
+
+  *String* | *String[ ]* &mdash; Optional.
 
   Undefined by
   default. A single entry ID, or an array of entry IDs, to be loaded from

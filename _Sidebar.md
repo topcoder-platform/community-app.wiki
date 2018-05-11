@@ -1,3 +1,4 @@
 ### Content
 - [Home](Home)
-- [`ContentfulLoader`](ContentfulLoader)
+- Contentful CMS Integration
+  - [`ContentfulLoader`](ContentfulLoader)

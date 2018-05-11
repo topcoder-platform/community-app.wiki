@@ -172,7 +172,7 @@ themselves are returned via `entries.items` map.
   `ContentfulLoader`.
 
 - ### **`preview: Boolean`**
-  *Optional. Default to* `false`.
+  *Optional. Defaults to* `false`.
 
   When `true`, all requested content and queries will be directed to
   Content Preview API; otherwise they will go to the main Content Delivery API,

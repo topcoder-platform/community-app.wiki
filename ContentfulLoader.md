@@ -11,6 +11,7 @@ The `ContentfulLoader` container is a generic tool for content loading from
     - [`entryIds`](#entryids-string--string)
     - [`entryQueries`](#entryqueries-boolean--object--object)
     - [`maxage`](#maxage-number)
+    - [`preview`](#preview-boolean)
     - [`refreshMaxage`](#refreshmaxage-number)
     - [`render`](#render-functiondata)
     - [`renderPlaceholder`](#renderplaceholder-function--object)

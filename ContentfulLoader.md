@@ -13,7 +13,7 @@ The `ContentfulLoader` container is a generic tool for content loading from
     - [`maxage`](#maxage-number)
     - [`refreshMaxage`](#refreshmaxage-number)
     - [`render`](#render-functiondata)
-    - [`renderPlaceholder`](#renderplaceholder-function-object)
+    - [`renderPlaceholder`](#renderplaceholder-function--object)
 
 ### Beware
 

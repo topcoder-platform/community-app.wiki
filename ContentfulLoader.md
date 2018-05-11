@@ -3,16 +3,17 @@
 The `ContentfulLoader` container is a generic tool for content loading from
 [Contentful CMS](https://www.contentful.com/).
 
-| Properties                                | Type                                                | Remarks                                                                   |
-| ----------------------------------------- | --------------------------------------------------- | ------------------------------------------------------------------------- |
-| [`assetIds`](#assetIds)                   | *String* &vert; *String[ ]*                         | Optional. Undefined by default.                                           |
-| [`assetQueries`](#assetQueries)           | *Boolean* &vert; *Object* &vert; *Object[ ]*        | Optional. Undefined by default.                                           |
-| [`entryIds`](#entryIds)                   | *String* &vert; *String[ ]*                         | Optional. Undefined by default.                                           |
-| [`entryQueries`](#entryQueries)           | *Boolean* &vert; *Object* &vert; *Object[ ]*        | Optional. Undefined by default.                                           |
-| [`maxage`](#maxage)                       | *Number*                                            | Optional. Milliseconds. Defaults to 5 &times; 60 &times; 1000 (5 mins).   |
-| [`refreshMaxage`](#refreshMaxage)         | *Number*                                            | Optional. Milliseconds. Defaults to 60 &times; 1000 (1 min).              |
-| [`render`](#render)                       | *Function*                                          | Arguments: `data`.                                                        |
-| [`renderPlaceholder`](#renderPlaceholder) | *Function* &vert; *Object*                          | Optional. Undefined by default.                                           |
+- [Oveview](#oveview)
+- [Detaled Reference](#detailed-reference)
+  - [`ContentfulLoader` properties](#contentfulloader-properties)
+    - [`assetIds`](#assertids)
+    - [`assetQueries`](#assetqueries)
+    - [`entryIds`](#entryids)
+    - [`entryQueries`](#entryqueries)
+    - [`maxage`](#maxage)
+    - [`refreshMaxage`](#refreshmaxage)
+    - [`render`](#render)
+    - [`renderPlaceholder`](#renderplaceholder)
 
 ### Beware
 
@@ -25,7 +26,7 @@ The `ContentfulLoader` container is a generic tool for content loading from
   - **`CONTENTFUL_PREVIEW_API_KEY`** &mdash; Access key for
     [Content Preview API](https://www.contentful.com/developers/docs/references/content-preview-api/)
 
-### Overview
+# Overview
 
 `ContentfulLoader` accepts four optional properties: `assetIds`, `assetQueries`,
 `entryIds`, and `entryQueries`, that allow to specify required content either
@@ -98,18 +99,17 @@ stored under `entries.matches[0]` path, it has an array of IDs of the matched
 items, and some additional information about the qeury. The matched items
 themselves are returned via `entries.items` map.
 
-### Detailed Reference
-`ContentfulLoader` component support following properties:
+# Detailed Reference
 
-- <a name="assetIds"></a>
-  **`assetIds`** &mdash; *String* | *String[ ]* &mdash; Optional. Undefined by
-  default.
-  
+### `ContentfulLoader` properties
+
+- ### **`assetIds: String | String[]`**
+  *Optional. Undefined by default.*
+
   A single asset ID, or an array of asset IDs, to be loaded from Contentful.
 
-- <a name="assetQueries"></a>
-  **`assetQueries`** &mdash; *Boolean* | *Object* | *Object[ ]* &mdash;
-  Optional. Undefined by default.
+- ### **`assetQueries: Boolean | Object | Object[]`**
+  *Optional. Undefined by default.*
   
   Asset queries to execute. If `true`, all assets will be queried; otherwise the
   query object, or an array of query objects, is accepted. Each query object may
@@ -125,17 +125,14 @@ themselves are returned via `entries.items` map.
   }
   ```
 
-- ### **`entryIds`**
+- ### **`entryIds: String | String[]`**
+  *Optional. Undefined by default.*
 
-  *String* | *String[ ]* &mdash; Optional.
-
-  Undefined by
-  default. A single entry ID, or an array of entry IDs, to be loaded from
+  A single entry ID, or an array of entry IDs, to be loaded from
   Contentful.
 
-- <a name="entryQueries"></a>
-  **`entryQueries`** &mdash; *Boolean* | *Object* | *Object[ ]* &mdash;
-  Optional. Undefined by default.
+- ### **`entryQueries: Boolean | Object | Object[]`**
+  *Optional. Undefined by default.*
   
   Entry queries to peform. If `true`, all
   entries will be queried; otherwise the query object, or an array of query
@@ -152,9 +149,8 @@ themselves are returned via `entries.items` map.
   }
   ```
 
-- <a name="maxage"></a>
-  **`maxage`** &mdash; *Number* &mdash; Optional. Milliseconds. Defaults to
-  5 &times; 60 &times; 1000 (5 mins).
+- ### **`maxage: Number`**
+  *Optional. Milliseconds. Defaults to 5 &times; 60 &times; 1000 (5 mins).*
 
   Each time you request a `ContentfulLoader` to load some assets / entries, or
   perform some queries, it looks first into the segment of Redux store, where
@@ -174,16 +170,15 @@ themselves are returned via `entries.items` map.
   than 5 minutes, and are not used by any existing instance of
   `ContentfulLoader`.
 
-- <a name="preview"></a>
-  **`preview`** &mdash; *Boolean* &mdash; Optional. Default to `false`.
+- ### **`preview: Boolean`**
+  *Optional. Default to* `false`.
 
   When `true`, all requested content and queries will be directed to
   Content Preview API; otherwise they will go to the main Content Delivery API,
   which serves only published content.
 
-- <a name="refreshMaxage"></a>
-  **`refreshMaxage`** &mdash; *Number* &mdash; Optional. Milliseconds. Defaults
-  to 60 &times; 1000 (1 min).
+- ### **`refreshMaxage: Number`**
+  *Optional. Milliseconds. Defaults to 60 &times; 1000 (1 min).*
 
   Each time you create a new instance of `ContentfulLoader`, or changes
   properties of an existing one, it will check the timestamps of all content and
@@ -196,55 +191,85 @@ themselves are returned via `entries.items` map.
   than `refreshMaxage`, so that when user interacts with a page, it does not
   notice data reloads, if they change no data.
 
-- <a name="render"></a>
-  **`render`** &mdash; *Function*
+- ### **`render: Function(data)`**
 
   The rendering function. It will be called once all requested content and
   queries are resolved. It should return ReactJS node to display inside the
-  loader. A `data` object with the following structure will be passed in as the
+  loader. The `data` object with the following structure will be passed in as the
   only argument of this function:
 
-  - `data.assets.items` &mdash; *Object* &mdash; A map with asset IDs as keys,
+  - `data.assets.items: Object`
+    
+    A map with asset IDs as keys,
     and corresponding asset objects as values. It will contain all assets
     explicitly requested via `assetIds` property, and also any other assets
     matched by `assetQueries`.
 
-  - `data.assets.matches` &mdash; *Object[ ]* &mdash; An array of matches found
+  - `data.assets.matches: Object[]`
+
+    An array of matches found
     for `assetQueries`, listed in the same order as the queries. If a single
     query was requested, this still will be an array with a single element.
     Each element will be an object with the following fields:
-    - `items` &mdash; *String[ ]* &mdash; Array of IDs of matched assets.
+
+    - `items: String[]` 
+      
+      Array of IDs of matched assets.
       The length of this array will be the minimum between `limit` and `total`.
       Mind the pagination! The actual asset object can be found by these IDs
       in `data.assets.items` map (see above);
-    - `limit` &mdash; *Number* &mdash; The maximal number of assets that API
-      returns for the query;
-    - `skip` &mdash; *Number* &mdash; The number of skipped assets (pagination);
-    - `total` &mdash; *Number* &mdash; The total number of assets found by API
-      for that query;
 
-  - `data.entries.items` &mdash; *Object* &mdash; A map with entry IDs as keys,
+    - `limit: Number`
+    
+      The maximal number of assets that API returns for the query;
+
+    - `skip: Number`
+    
+      The number of skipped assets (pagination);
+
+    - `total: Number`
+    
+      The total number of assets found by API for that query;
+
+  - `data.entries.items: Object`
+  
+    A map with entry IDs as keys,
     and corresponding entry objects as values. It will contain all entries
     explicitly requested via `entryIds` property, and also any other entries
     matched by `entryQueries`.
 
-  - `data.entries.matches` &mdash; *Object[ ]* &mdash; An array of matches found
+  - `data.entries.matches: Object []`
+  
+    An array of matches found
     for `entryQueries`, listed in the same order as the queries. If a single
     query was requested, this still will be an array with a single element.
     Each element will be an object with the following fields:
-    - `items` &mdash; *String[ ]* &mdash; Array of IDs of matched entries.
+
+    - `items: String[]`
+    
+      Array of IDs of matched entries.
       The length of this array will be the minimum between `limit` and `total`.
       Mind the pagination! The actual asset object can be found by these IDs
       in `data.entries.items` map (see above);
-    - `limit` &mdash; *Number* &mdash; The maximal number of entries that API
-      returns for the query;
-    - `skip` &mdash; *Number* &mdash; The number of skipped entries (pagination);
-    - `total` &mdash; *Number* &mdash; The total number of entries found by API
-      for that query;
 
-- <a name="renderPlaceholder"></a>
-  **`renderPlaceholder`** &mdash; *Function* | *Object* &mdash; Optional.
-  Undefined by default.
+    - `limit: Number`
+    
+      The maximal number of entries that API returns for the query;
+
+    - `skip: Number`
+    
+      The number of skipped entries (pagination);
+
+    - `total: Number`
+    
+      The total number of entries found by API for that query;
+
+  - `data.preview: Boolean`
+
+    `true` if data were fetched from Content Preview API; `false` otherwise.
+
+- ### **`renderPlaceholder: Function | Object`**
+  *Optional. Undefined by default*
 
   The component, or ReactJS node, to be rendered inside the container each time
   when any of the requested content or queries is not found in the Redux store

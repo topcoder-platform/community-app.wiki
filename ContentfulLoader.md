@@ -6,14 +6,14 @@ The `ContentfulLoader` container is a generic tool for content loading from
 - [Oveview](#oveview)
 - [Detaled Reference](#detailed-reference)
   - [`ContentfulLoader` properties](#contentfulloader-properties)
-    - [`assetIds`](#assertids)
-    - [`assetQueries`](#assetqueries)
-    - [`entryIds`](#entryids)
-    - [`entryQueries`](#entryqueries)
-    - [`maxage`](#maxage)
-    - [`refreshMaxage`](#refreshmaxage)
-    - [`render`](#render)
-    - [`renderPlaceholder`](#renderplaceholder)
+    - [`assetIds`](#assertids-string--string)
+    - [`assetQueries`](#assetqueries-boolean--object--object)
+    - [`entryIds`](#entryids-string--string)
+    - [`entryQueries`](#entryqueries-boolean--object--object)
+    - [`maxage`](#maxage-number)
+    - [`refreshMaxage`](#refreshmaxage-number)
+    - [`render`](#render-functiondata)
+    - [`renderPlaceholder`](#renderplaceholder-function-object)
 
 ### Beware
 

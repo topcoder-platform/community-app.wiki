@@ -3,8 +3,10 @@ Management System (CMS) for all content that should be frequently updated
 without participation of Development team. This is your brief on development of
 contentful components.
 
-- [Environment Setup](#Environment-Setup)
-- [Content Loading from Contentful](#Content-Loading-from-Contentful)
+- [Environment Setup](#environment-setup)
+- [Design of a Good Contentful Component](#design-of-a-good-contentful-component)
+  - [Architecture](#architecture-of-the-banner)
+  - [Design of The Underlying Data Model](#design-of-the-underlying-data-model)
 
 ## Environment Setup
 

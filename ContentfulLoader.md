@@ -16,17 +16,6 @@ The `ContentfulLoader` container is a generic tool for content loading from
     - [`render`](#render-functiondata)
     - [`renderPlaceholder`](#renderplaceholder-function--object)
 
-### Beware
-
-- For local development, be sure to set the following environment
-  variables (to get them register your own Contentful account):
-  - **`CONTENTFUL_SPACE_ID`** &mdash; ID of your Contentful space;
-  - **`CONTENTFUL_CDN_API_KEY`** &mdash; Access key for
-    [Content Delivery API](https://www.contentful.com/developers/docs/references/content-delivery-api/)
-  - **`CONTENTFUL_LOCAL_MODE`** &mdash; Set this to `true`.
-  - **`CONTENTFUL_PREVIEW_API_KEY`** &mdash; Access key for
-    [Content Preview API](https://www.contentful.com/developers/docs/references/content-preview-api/)
-
 # Overview
 
 `ContentfulLoader` accepts four optional properties: `assetIds`, `assetQueries`,

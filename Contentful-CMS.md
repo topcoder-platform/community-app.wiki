@@ -30,7 +30,7 @@ $ contentful space import --space-id <DESTINATION_SPACE_ID> --content-file <JSON
 
 To export Contentful data models from your account do:
 ```bash
-$ contentful space export --space-id <SOURCE_SPACE_ID> --content-model-only
+$ contentful space export --space-id <SOURCE_SPACE_ID> --skip-content
 ```
 
 To run Community App locally against your Contentful account:

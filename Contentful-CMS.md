@@ -23,7 +23,7 @@ $ contentful login
 ```
 
 Then download and import
-[this space](https://drive.google.com/open?id=1hD_D8ySDJS8_o4x0FpjL1F6w1BNrbkAj):
+[the TC base config space](https://github.com/topcoder-platform/community-app/blob/new-develop/config/contentful/space.json):
 ```bash
 $ contentful space import --space-id <DESTINATION_SPACE_ID> --content-file <JSON_FILE_TO_IMPORT> --content-model-only
 ```
@@ -55,7 +55,7 @@ To run Community App locally against your Contentful account:
 
 ## Design of a Good Contentful Component
 
-At the moment, [Contentful Banner](https://github.com/topcoder-platform/community-app/tree/develop/src/shared/components/Contentful/Banner)
+At the moment, [Contentful Banner](https://github.com/topcoder-platform/community-app/tree/new-develop/src/shared/components/Contentful/Banner)
 component should be taken as an example of a good Contentful Component. Please,
 design and implement other contentful components in a similar way.
 

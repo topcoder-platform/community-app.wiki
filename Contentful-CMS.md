@@ -67,7 +67,7 @@ design can be very different, compare header banners at the following pages:
 - [Veterans Community](https://community-app.topcoder-dev.com/community/veterans)
 
 ### Architecture of The Banner
-- [`Banner.jsx`](https://github.com/topcoder-platform/community-app/tree/develop/src/shared/components/Contentful/Banner)
+- [`Banner.jsx`](https://github.com/topcoder-platform/community-app/tree/new-develop/src/shared/components/Contentful/Banner)
   is a simple functional component that, given all banner data as props, renders
   corresponding JSX markup.
 
@@ -81,13 +81,13 @@ design can be very different, compare header banners at the following pages:
     It might be necessary for banners; for example, position and size of the
     banner content is different at each page of TopGear community.
 
-    Banner themes are located [here](https://github.com/topcoder-platform/community-app/tree/develop/src/shared/components/Contentful/Banner/themes).
+    Banner themes are located [here](https://github.com/topcoder-platform/community-app/tree/new-develop/src/shared/components/Contentful/Banner/themes).
 
   - It tries to be as generic as possible. It does not ask for banner title,
     and text as separate props; it just assumes that all content will be
     provided as Markdown code, thus any textual content can be rendered into it.
 
-- [`index.js`](https://github.com/topcoder-platform/community-app/blob/develop/src/shared/components/Contentful/Banner/index.jsx)
+- [`index.js`](https://github.com/topcoder-platform/community-app/blob/new-develop/src/shared/components/Contentful/Banner/index.jsx)
   takes care about the loading of banner data from Contentful, selection of the
   theme specified in CMS, and then it uses `Banner.jsx` for the actual rendering.
 

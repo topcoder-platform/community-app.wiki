@@ -25,7 +25,7 @@ $ contentful login
 Then download and import
 [this space](https://drive.google.com/open?id=1hD_D8ySDJS8_o4x0FpjL1F6w1BNrbkAj):
 ```bash
-$ contentful space import --space-id <DESTINATION_SPACE_ID> --content-file <JSON_FILE_TO_IMPORT> --skip-content
+$ contentful space import --space-id <DESTINATION_SPACE_ID> --content-file <JSON_FILE_TO_IMPORT> --content-model-only
 ```
 
 To export Contentful data models from your account do:

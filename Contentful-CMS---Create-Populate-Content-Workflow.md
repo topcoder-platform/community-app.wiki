@@ -25,3 +25,4 @@ We try to keep those up-to-date to be able to use the preview API to demo conten
 
 `http://local.topcoder-dev.com:3000/examples/contentful/viewport/56DJ8zVHSgK6AceCqKqmqY`
 
+This copy/paste can be made easier with the Contentful's [content preview](https://www.contentful.com/r/knowledgebase/setup-content-preview/) functionality. Just setup it using the links as described above. Then You will be able to just click the "Open preview" button and see the changes.

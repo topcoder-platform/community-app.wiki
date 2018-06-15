@@ -1,10 +1,10 @@
 ### Content
 - [Home](Home)
-- Contentful CMS
-  - [Integration](Contentful-CMS)
-  - [Create/Update Content](Contentful-CMS---Create-Populate-Content-Workflow)
-  - [`ContentfulLoader`](ContentfulLoader)
+- [Contentful CMS](Conentful-CMS)
+  - [Integration](Basics)
+  - [Create/Update Content](Create-Populate-Content-Workflow)
+  - [**ContentfulLoader**](ContentfulLoader)
 
 - [For Contentent Writers](For-Content-Writers)
-  - [Basics](Basics)
+  - [Basics](/for-content-writers/Basics)
   - [Content Types](Content-Types)

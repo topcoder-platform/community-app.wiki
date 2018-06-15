@@ -1,13 +1,3 @@
-[Contentful](https://www.contentful.com/) was chosen to be our Content
-Management System (CMS) for all content that should be frequently updated
-without participation of Development team. This is your brief on development of
-contentful components.
-
-- [Environment Setup](#environment-setup)
-- [Design of a Good Contentful Component](#design-of-a-good-contentful-component)
-  - [Architecture](#architecture-of-the-banner)
-  - [Design of The Underlying Data Model](#design-of-the-underlying-data-model)
-
 ## Environment Setup
 
 It is not feasible to have a common Contentful environment for development. You

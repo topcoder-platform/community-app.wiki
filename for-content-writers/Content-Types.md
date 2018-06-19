@@ -27,6 +27,10 @@
   a list of **AccordionItem** objects, that provide
   *Brief Question &ndash; Not necessarily brief answer* type of content.
 
+- **Quote** - Component for styled quote blocks. Supports themes and author avatar, name, affiliation.
+
+- **Video** - Component to embed external videos via source url. Supports multiple options like `autoplay` and etc.
+
 ### Planned Content  Types
 
 - **Route** &ndash; It will allow create new pages from within CMS. For each

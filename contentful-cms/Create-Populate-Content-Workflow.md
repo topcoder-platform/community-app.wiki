@@ -7,7 +7,7 @@ We are using the unique `name` field of the Content model to link/find content f
 We have following linked `name` fields:
 - `'Blockchain Community - Home'` - viewport home page Blockchain Community
 - `'Mobile Community - Home'` - viewport home page Mobile Community
-- `'Mobile Community - Learn'` - viewport Learn page (/learn) for Mobile Community
+- `'Mobile Community - Learn'` - viewport Learn page (`/learn`) for Mobile Community
 
 we will try to keep this reference up to date.
 

@@ -2,7 +2,7 @@
 - [Home](Home)
 - [Contentful CMS](Conentful-CMS)
   - [Integration](Integration)
-  - [Linking Content](Create-Populate-Content-Workflow)
+  - [Linking Content](Linking-Content-Workflow)
   - [**ContentfulLoader**](ContentfulLoader)
 
 - [For Contentent Writers](For-Content-Writers)

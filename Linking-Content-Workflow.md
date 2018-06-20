@@ -8,6 +8,9 @@ We have following linked `name` fields:
 - `'Blockchain Community - Home'` - viewport home page Blockchain Community
 - `'Mobile Community - Home'` - viewport home page Mobile Community
 - `'Mobile Community - Learn'` - viewport Learn page (`/learn`) for Mobile Community
+- `'Iot Community - Home'` - viewport home page IoT Community
+- `'Iot Community - Get Started'` - viewport Get Started page IoT Community
+- `'Iot Community - About'` - viewport About page IoT Community
 
 we will try to keep this reference up to date.
 

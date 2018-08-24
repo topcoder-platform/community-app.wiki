@@ -13,7 +13,7 @@ $ contentful login
 ```
 
 Then download and import
-[the TC base config space](https://github.com/topcoder-platform/community-app/blob/new-develop/config/contentful/space.json):
+[the TC base config space](https://github.com/topcoder-platform/community-app/blob/new-develop/config/contentful/community.json):
 ```bash
 $ contentful space import --space-id <DESTINATION_SPACE_ID> --content-file <JSON_FILE_TO_IMPORT> --content-model-only
 ```

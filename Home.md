@@ -1,1 +1,1 @@
-Welcome to the `community-app` wiki!
+Documentation is here: https://github.com/topcoder-platform/community-app/tree/develop/docs

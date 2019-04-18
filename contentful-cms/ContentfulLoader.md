@@ -1,1 +1,0 @@
-Moved [inside the codebase](https://github.com/topcoder-platform/community-app/blob/develop/docs/contentful/contentful-loader.md)
